@@ -48,7 +48,7 @@ Ao todo, a Parte 2 calcula **1.753 scores** em 33 modelos e 26 métricas, com va
 
 ## Base de dados
 
-O arquivo `table6.csv` (≈ 390 MB) ultrapassa o limite de tamanho do GitHub e está disponível no Google Drive: **[table6.csv no Google Drive](LINK_DO_CSV_NO_DRIVE)**.
+O arquivo `table6.csv` (≈ 390 MB) ultrapassa o limite de tamanho do GitHub e está disponível no Google Drive: **[table6.csv no Google Drive](https://drive.google.com/file/d/1QVnUz8GYeZ28BIjUuqXNSEl46ra_ENcl/view?usp=sharing)**.
 
 ## Como executar
 
